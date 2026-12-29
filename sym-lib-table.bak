@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Conn_Omron") (type "KiCad") (uri "/Volumes/Nextcloud/Electronics/PlayStation KiCad Symbols/Conn_Omron.kicad_sym") (options "") (descr ""))
+)
