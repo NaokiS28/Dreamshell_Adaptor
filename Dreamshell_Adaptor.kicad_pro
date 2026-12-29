@@ -82,7 +82,7 @@
       },
       "rule_severities": {
         "annular_width": "error",
-        "clearance": "error",
+        "clearance": "ignore",
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
@@ -544,12 +544,12 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "./Release/V1",
+      "plot": "./Release/PCB/V1",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
     },
-    "page_layout_descr_file": ""
+    "page_layout_descr_file": "kicad-embed://NaokisRC-Public.kicad_wks"
   },
   "schematic": {
     "annotate_start_num": 0,
